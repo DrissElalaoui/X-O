@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+body {
+    background-color: rgb(15, 15, 109);
+}
+.vh {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.vh .section {
+  width: 900px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+  
+}
+.section .center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.section .ecran {
+    width: 200px;
+    height: 45px;
+    background-color: #070853;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(255, 208, 0);
+    border: 1px solid #009990;
+    padding: 10px 0;
+    margin-top: 30px;
+}
+.section .ecran p {
+    font-size: 30px;
+    font-weight: 500;
+}
+.section .ecran p i {
+    margin-right: 10px;
+}
+.section .box {
+    margin: 30px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 2px;
+    background-color: #6b4220;
+    cursor: auto;
+    border: 1px solid #070853;
+}
+
+.section .box button {
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    background-color: #fbe4d6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.5s ease;
+}
+.section .box button p {
+    font-size: 50px;
+}
+.section .new button {
+    width: 200px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: #070853;
+    color: rgb(255, 208, 0);
+    border: none;
+    transition: .5s;
+    border: 1px solid #009990;
+    box-shadow: #009990 0px 6px 24px 0px, #009990 0px 0px 0px 1px;
+    margin-bottom: 30px;
+}
+.section .new button:hover {
+    background-color: #131581;
+}
+.section .left {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    margin: 0 40px;
+}
+.section .left .para-1 {
+    background-color: #009990;
+    height: 35%;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+.section .left .para-2 {
+    background-color: #070853;
+    height: 65%;
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: 1px solid #009990;
+    color: rgb(255, 208, 0);
+}
+.section .right .para-1 {
+    background-color: #009990;
+    height: 35%;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+.section .right .para-2 {
+    background-color: #070853;
+    height: 65%;
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: 1px solid #009990;
+    color: rgb(255, 208, 0);
+}
+.section .right {
+    width: 100px;
+    height: 100px;
+    margin: 0 40px;
+    border-radius: 10px;
+}
+audio {
+    display: none;
+}
+@media (max-width: 760px) {
+    .vh .section {
+        flex-direction: column; 
+    }
+}
+
+@media (max-width: 375px) and (max-height: 667px) {
+  /* Styles spécifiques pour les petits écrans comme iPhone SE en portrait */
+  .vh {
+        height: 110vh;
+    }
+}
