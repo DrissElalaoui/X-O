@@ -247,3 +247,4 @@ document.getElementById('new-game').addEventListener("click",function() {
         newGame = 1
     }
 })
+
